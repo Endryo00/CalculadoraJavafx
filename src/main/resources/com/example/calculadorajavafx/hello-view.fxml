@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.calculadorajavafx.HelloController">
+
+    <padding><Insets top="20" left="20" right="20" bottom="20"/></padding>
+
+    <TextField fx:id="txtNum1" promptText="Número 1" />
+    <TextField fx:id="txtNum2" promptText="Número 2" />
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="+" onAction="#somar"/>
+        <Button text="-" onAction="#subtrair"/>
+        <Button text="×" onAction="#multiplicar"/>
+        <Button text="÷" onAction="#dividir"/>
+    </HBox>
+
+    <Label fx:id="lblResultado" text="Resultado aparecerá aqui" />
+
+</VBox>
